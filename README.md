@@ -1,10 +1,18 @@
-## Hi there 👋
-I'm Milan Bjegović – a blockchain enthusiast and full-stack developer passionate about decentralized technologies.
 
-- 🔭 Currently working at: TIMACUM Blockchain Systems (www.timacum.com) & Road Knights, Inc. (www.roadknights.us)
-- 🌱 Currently learning Rust and Kubernetes
-- 👯 Looking to collaborate on: WEB3 and Rust projects
-- 🤔 Interested in: decentralization & distributed systems
-- 💬 Ask me about: Solidity and Rust
-- 📫 How to reach me: milanbjegovic@gmail.com or [LinkedIn](https://www.linkedin.com/in/milanbjegovic/)
-- 🚗 Founder of [OldTimers Offer](https://oldtimersoffer.com/): a Web3-powered classic vehicle marketplace
+## Hi there 👋 I'm Milan Bjegović
+Software Engineer focused on **DevOps, AWS, Cloud Infrastructure, Rust, Backend Development, and Blockchain technologies**.
+
+I have experience building and operating production applications, backend systems, blockchain integrations, and cloud infrastructure.
+
+- ☁️ **DevOps & Cloud:** AWS, Docker, Docker Compose, Nginx, CI/CD, CloudWatch, Linux
+- 🦀 **Rust:** Actix Web, Axum, Rocket, Yew, SQLx
+- ⚙️ **Backend:** Rust, NestJS, PostgreSQL, MySQL, Redis
+- ⛓️ **Blockchain:** Solidity, EVM, XRPL, Web3 integrations, Wallet Infrastructure
+- 🏦 **FinTech:** KYC/KYT, DFNS, Sumsub, digital asset infrastructure
+- 📊 **Observability:** AWS CloudWatch, Grafana, Logs Insights, monitoring & incident response
+- 🚗 **Founder of [OldTimers Offer](https://oldtimersoffer.com/)** — a Web3-powered classic vehicle marketplace
+- 🤝 Open to remote B2B opportunities in DevOps, Rust, Backend, and Blockchain engineering
+
+### 📫 How to reach me
+
+📧 milanbjegovic@gmail.com or 💼 [LinkedIn](https://www.linkedin.com/in/milanbjegovic/)
