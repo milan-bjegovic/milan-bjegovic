@@ -18,7 +18,7 @@ Software Engineer with professional blockchain development experience since 2019
 
 ## 🚀 Featured Project
 
-### [Oldtimers Offer](https://oldtimersoffer.com/)
+### <img src="https://images.oldtimersoffer.com/photos/new-logo.png" width="64" align="center" alt="Oldtimers Offer Logo"> [Oldtimers Offer](https://oldtimersoffer.com/)
 
 An international classic vehicle marketplace featuring:
 
